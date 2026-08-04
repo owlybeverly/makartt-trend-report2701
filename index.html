@@ -1,0 +1,810 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Makartt 2027 January Nail Trend Forecast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&family=Noto+Sans+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    /* === MAKARTT THEME === */
+    :root{--coral:#e85d5d;--dark-coral:#d44a4a;--cream:#f5f0e8;--ink:#1a1a1a;--gray:#6b6b6b;--white:#fff;--display:"Bebas Neue","Noto Sans SC",sans-serif;--body:"Inter","Noto Sans SC",sans-serif;--stage-bg:#0b0b0b;--slide-bg:var(--cream);--ease:cubic-bezier(.16,1,.3,1)}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--body);color:var(--ink)}
+    /* === FIXED 1920×1080 STAGE === */
+    html,body{width:100%;height:100%;overflow:hidden;background:var(--stage-bg)}.deck-viewport{position:fixed;inset:0;overflow:hidden;background:var(--stage-bg)}.deck-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:var(--slide-bg)}.slide{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:block;visibility:hidden;opacity:0;pointer-events:none;background:var(--slide-bg)}.slide.active,.slide.visible{visibility:visible;opacity:1;pointer-events:auto;z-index:1}img,video,canvas,svg{max-width:100%;max-height:100%}
+    /* === SURFACES & TYPE === */
+    .cream{background:var(--cream)}.ink{background:var(--ink);color:var(--cream)}.coral{background:var(--coral)}.hatch::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 20px,rgba(0,0,0,.055) 20px 40px);pointer-events:none}header{position:absolute;left:86px;right:86px;top:54px;z-index:2}header h2{font:400 74px/.98 var(--display);letter-spacing:2px;margin-top:14px}header p{margin-top:12px;font-size:16px;letter-spacing:2px;color:var(--gray)}.ink header p{color:#bbb}.eyebrow{font-size:14px;font-weight:700;letter-spacing:4px;color:var(--coral)}.eyebrow.ink{color:var(--ink)}h3,h4{font-family:var(--display);font-weight:400;letter-spacing:1px}.reveal{opacity:0;transform:translateY(28px);transition:opacity .62s var(--ease),transform .62s var(--ease)}.visible .reveal{opacity:1;transform:none}.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.media{width:100%;height:100%;object-fit:contain;background:#ece6dd}.image-placeholder{height:100%;display:grid;place-items:center;background:#ddd;color:#777;font:400 42px var(--display)}.empty{grid-column:1/-1;display:grid;place-items:center;min-height:260px;border:3px dashed rgba(128,128,128,.4);font-size:28px;color:var(--gray)}a{color:inherit}
+    /* === PAGE 1 COVER === */
+    .cover{background:var(--cream)}.cover-ink{position:absolute;left:0;top:0;width:740px;height:1080px;background:var(--ink)}.cover-coral{position:absolute;left:740px;right:0;top:0;height:300px;background:var(--coral)}.cover-meta{position:absolute;left:78px;top:70px;color:var(--coral);font:400 36px var(--display);letter-spacing:3px}.cover-title{position:absolute;left:75px;top:175px;color:var(--cream);font:400 194px/.82 var(--display);letter-spacing:4px}.cover-copy{position:absolute;left:820px;top:88px;width:930px}.cover-copy h2{font-size:53px;line-height:1.25;margin-top:300px;max-width:900px}.cover-copy p{font-size:21px;line-height:1.55;margin-top:38px;max-width:880px}.cover-copy p b{color:var(--coral);letter-spacing:2px}.ghost{position:absolute;right:25px;bottom:-120px;font:400 590px/.8 var(--display);color:rgba(232,93,93,.14)}
+    /* === PAGE 2 KEYWORDS === */
+    .keyword-grid{position:absolute;left:86px;right:86px;top:238px;bottom:66px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}.keyword-card{background:#fff;border-top:6px solid var(--coral);display:grid;grid-template-rows:220px 1fr;overflow:hidden}.keyword-card .card-body{padding:21px 22px 54px;position:relative}.keyword-card .ordinal{font:400 62px/.8 var(--display);color:rgba(232,93,93,.2)}.keyword-card h3{font-size:31px;line-height:1.02;margin-top:11px}.keyword-card p{font-size:16px;line-height:1.42;margin-top:12px;color:var(--gray)}.keyword-card small{position:absolute;left:22px;right:20px;bottom:18px;font-size:9px;line-height:1.3;letter-spacing:.6px;overflow-wrap:anywhere}
+    /* === PAGE 3 MAGAZINES === */
+    .magazine-grid{position:absolute;left:86px;right:86px;top:220px;bottom:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.magazine-card{background:var(--ink);color:var(--cream);display:grid;grid-template-rows:250px 1fr;overflow:hidden;border-top:6px solid var(--cream)}.magazine-copy{padding:22px 24px}.magazine-card h3{font-size:48px}.magazine-card h4{font:600 18px/1.3 var(--body);margin-top:6px}.magazine-card small{display:block;color:#aaa;margin-top:6px}.magazine-card p{font-size:16px;line-height:1.42;margin-top:11px}.magazine-card a{display:inline-block;margin-top:12px;color:var(--coral);font-size:12px;font-weight:700}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{border:1px solid var(--coral);padding:4px 7px;font-size:10px}
+    /* === PAGE 4 COLOR + TECHNIQUE === */
+    .split-title{position:absolute;left:70px;top:0;width:500px;height:1080px;background:var(--coral);padding:75px 60px;color:var(--ink)}.split-title h2{font:400 78px/.94 var(--display);margin-top:35px}.color-grid{position:absolute;left:620px;right:65px;top:70px;height:270px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.swatch{padding:15px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}.swatch b{font:400 24px/1 var(--display)}.swatch small{margin-top:7px}.technique-grid{position:absolute;left:620px;right:65px;top:382px;bottom:65px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.technique{background:var(--cream);color:var(--ink);padding:18px;display:grid;grid-template-rows:250px auto 1fr;overflow:hidden}.technique h3{font-size:32px;line-height:1.05;margin-top:14px}.technique p{font-size:15px;line-height:1.42;margin-top:9px;color:var(--gray)}
+    /* === PAGE 5 & 7 DATA === */
+    .data-slide header h2{font-size:76px}.data-head,.data-row{display:grid;grid-template-columns:55px 1.8fr .7fr .6fr .6fr;align-items:center;gap:16px}.data-head{position:absolute;left:90px;right:90px;top:255px;height:50px;border-bottom:3px solid var(--ink);font-size:13px;letter-spacing:2px}.data-table{position:absolute;left:90px;right:90px;top:320px;bottom:95px;display:grid;grid-auto-rows:minmax(46px,1fr);overflow:hidden}.data-row{border-bottom:1px solid #cfc7bc;font-size:18px}.data-row span{color:var(--coral);font-size:27px}.data-row em{font-style:normal;color:var(--gray)}.star-note{position:absolute;left:90px;bottom:48px;color:var(--coral);font-size:13px;letter-spacing:2px}.pin-head,.pin-row{display:grid;grid-template-columns:55px 1.7fr .8fr .65fr .65fr .65fr;align-items:center;gap:14px}.pin-head{position:absolute;left:90px;right:90px;top:255px;height:50px;border-bottom:3px solid var(--ink);font-size:13px;letter-spacing:2px}.pin-table{position:absolute;left:90px;right:90px;top:320px;bottom:70px;display:grid;grid-auto-rows:minmax(48px,1fr);overflow:hidden}.pin-row{border-bottom:1px solid rgba(0,0,0,.22);font-size:18px}.pin-row span{font-size:27px}.pin-row em{font-style:normal}
+    /* === PAGE 6 VIDEO === */
+    .video-grid{position:absolute;left:85px;right:85px;top:232px;bottom:62px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.video-card{background:var(--cream);color:var(--ink);padding:14px;text-decoration:none;border-top:6px solid var(--coral);overflow:hidden}.video-thumb{height:360px;position:relative;overflow:hidden;background:#111}.video-thumb .media{object-fit:contain;background:#111}.video-thumb span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(232,93,93,.92);color:#fff;font-size:24px}.video-card h3{font-size:30px;line-height:1;margin-top:15px;overflow-wrap:anywhere}.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px;padding:10px 0;border-top:1px solid #d8d0c5;border-bottom:1px solid #d8d0c5}.metric-row span{display:block}.metric-row b{display:block;color:var(--coral);font-size:15px;line-height:1}.metric-row small{display:block;margin-top:5px;color:var(--gray);font-size:9px;letter-spacing:1px}.video-card p{font-size:14px;line-height:1.34;margin-top:10px;font-weight:600}.video-card>.note{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--gray);font-size:12px;line-height:1.35;margin-top:8px}
+    /* === PAGE 8 EVENTS === */
+    .event-grid{position:absolute;left:90px;right:90px;top:230px;bottom:62px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:14px}.event{background:#fff;border-top:5px solid var(--coral);padding:18px 20px;display:block;overflow:hidden}.event time{font:400 28px var(--display);color:var(--coral)}.event small{display:block;letter-spacing:1.6px;color:var(--gray);font-size:10px;margin-top:4px}.event h3{font-size:30px;line-height:1.05;margin-top:6px}.event h3 a{text-decoration:none;border-bottom:2px solid rgba(232,93,93,.45)}.event h3 a:hover{color:var(--coral)}.event p{font-size:15px;line-height:1.4;margin-top:9px;color:var(--gray)}
+    /* === PAGE 9 FORECAST BOARD === */
+    .trend-grid{position:absolute;left:85px;right:85px;top:220px;bottom:60px;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:16px}.trend-card{background:var(--cream);color:var(--ink);display:grid;grid-template-columns:48% 52%;overflow:hidden}.trend-images{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:5px;padding:6px;background:#d8d0c5;overflow:hidden}.trend-images .media:first-child{grid-row:1/3}.trend-images .media{object-fit:contain;background:#f2eee8}.trend-copy{padding:18px 20px;overflow:hidden}.trend-copy span{font-size:10px;letter-spacing:2px;color:var(--coral);font-weight:700}.trend-copy h3{font-size:34px;line-height:1.02;margin-top:6px}.trend-copy p{font-size:15px;line-height:1.38;margin-top:9px;color:var(--gray)}.trend-copy small{display:block;margin-top:9px;color:#999;font-size:9px;line-height:1.3;overflow-wrap:anywhere}
+    /* === PAGE 10 ACTION === */
+    .product-slide header p{color:var(--ink);font-weight:700;letter-spacing:1.4px}.product-grid{position:absolute;left:85px;right:85px;top:225px;bottom:58px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product-card{background:var(--cream);padding:20px 22px;border-top:7px solid var(--ink);overflow:hidden;box-shadow:0 12px 28px rgba(72,29,29,.12)}.product-card .card-no{font:400 54px/.8 var(--display);color:rgba(232,93,93,.42)}.product-card h3{font-size:34px;line-height:1.04;margin-top:15px}.style-line{margin-top:9px;color:var(--dark-coral);font-size:14px;font-weight:700;line-height:1.35}.product-pair{margin-top:17px;border-top:1px solid #d8cfc3;border-bottom:1px solid #d8cfc3;padding:10px 0}.sku-row{padding:7px 0}.sku-row+ .sku-row{border-top:1px dashed #d8cfc3}.sku-row b{display:block;color:var(--ink);font-size:15px;line-height:1.22}.sku-row a{display:inline-block;margin-top:4px;color:var(--dark-coral);font-size:11px;font-weight:700;text-decoration:none}.sku-row small{float:right;color:#5b5148;font-size:10px}.channel-block{margin-top:15px;padding-left:12px;border-left:4px solid var(--coral)}.channel-block h4{font:700 11px var(--body);letter-spacing:1.5px;color:var(--ink)}.channel-block p{margin-top:6px;color:#3f3933;font-size:14px;line-height:1.38}.catalog-note{position:absolute;right:88px;bottom:25px;color:rgba(26,26,26,.72);font-size:10px;letter-spacing:1px}
+    /* === PAGE 7 LIGHT PINTEREST TABLE === */
+    .pin-slide{background:linear-gradient(135deg,#fffaf3 0%,#f5f0e8 64%,#f1d8cf 100%);color:var(--ink)}.pin-slide::before{opacity:.35}.pin-slide .pin-head{border-color:var(--ink)}.pin-slide .pin-row{background:rgba(255,255,255,.48);padding:0 10px;border-bottom-color:#d7cec2}.pin-slide .pin-row:nth-child(even){background:rgba(255,255,255,.72)}.pin-slide .pin-row span{color:var(--coral)}
+    /* === CONTROLS === */
+    .controls{position:fixed;right:22px;bottom:20px;z-index:1000;display:flex;align-items:center;gap:10px;color:#fff;font:600 13px var(--body);letter-spacing:2px}.controls button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,20,.78);color:#fff;cursor:pointer}.progress{position:fixed;left:0;bottom:0;height:4px;background:var(--coral);z-index:1000;transition:width .3s var(--ease)}
+    @media print{html,body{width:1920px;height:auto;overflow:visible;background:#fff}.deck-viewport{position:static;overflow:visible}.deck-stage{position:static;transform:none!important}.slide{position:relative;display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;break-after:page}.controls,.progress{display:none!important}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.2s!important}}
+  </style>
+</head>
+<body>
+  <div class="deck-viewport">
+<main class="deck-stage" id="deckStage">
+<section class="slide cover active visible" aria-label="Cover">
+      <div class="cover-ink">
+</div>
+<div class="cover-coral hatch">
+</div>
+      <div class="cover-meta reveal">US / January / 2027</div>
+      <h1 class="cover-title reveal d1">NAIL<br>TREND<br>FORECAST</h1>
+      <div class="cover-copy">
+<div class="eyebrow reveal">JANUARY BRAND TAKEAWAY</div>
+      <h2 class="cn reveal d1">2027 年 1 月，美甲消费者会同时追求两种感觉：新年后的干净焕新，以及情人节前的轻甜预热。奶白、冰蓝猫眼和简单爱心将成为最容易传播的三类视觉。</h2>
+      <p class="reveal d2">
+<b>WHAT MAKARTT CAN DO</b>
+<br>用奶白和裸色做常青底色，再叠加猫眼、细法式、圆点和爱心配件，让同一组产品覆盖新年焕新、红毯热点和情人节预热。</p>
+</div>
+      <div class="ghost">27</div>
+</section>
+<section class="slide cream" aria-label="Magazine trend keywords">
+<header>
+<div class="eyebrow">01 / WHAT JANUARY SHOULD LOOK LIKE</div>
+<h2>5 VISUAL DIRECTIONS TO USE</h2>
+<p>三家美妆媒体共同指向的品牌视觉方向 · JANUARY 2026</p>
+</header>
+<div class="keyword-grid">
+<article class="keyword-card reveal d1">
+      <img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif" alt="Frosted Sheers">
+<div class="card-body">
+<span class="ordinal">01</span>
+      <h3>Frosted Sheers</h3>
+<p>奶白、冰蓝和半透明质感，让指尖看起来干净、轻盈，适合新年焕新内容。</p>
+      <small>VOGUE · ALLURE · COSMOPOLITAN 均有相关表达</small>
+</div>
+</article>
+<article class="keyword-card reveal d2">
+      <img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-01.webp" alt="Metallic Magnetism">
+<div class="card-body">
+<span class="ordinal">02</span>
+      <h3>Metallic Magnetism</h3>
+<p>猫眼、丝绒闪和少量金属光，能在短视频里形成明显的移动光效。</p>
+      <small>VOGUE · ALLURE · COSMOPOLITAN 均有相关表达</small>
+</div>
+</article>
+<article class="keyword-card reveal d3">
+      <img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-hero.webp" alt="Mixed-Texture French">
+<div class="card-body">
+<span class="ordinal">03</span>
+      <h3>Mixed-Texture French</h3>
+<p>法式不再只有白边，可以加入猫眼、镜面、3D 和哑光对比，做出更有记忆点的细节。</p>
+      <small>VOGUE · ALLURE · COSMOPOLITAN 均有相关表达</small>
+</div>
+</article>
+<article class="keyword-card reveal d4">
+      <img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-coquette.avif" alt="Winter Prints">
+<div class="card-body">
+<span class="ordinal">04</span>
+      <h3>Winter Prints</h3>
+<p>圆点、格纹、蕾丝和动物纹，让冬季美甲更像穿搭配饰，适合做系列化内容。</p>
+      <small>VOGUE · ALLURE · COSMOPOLITAN 均有相关表达</small>
+</div>
+</article>
+<article class="keyword-card reveal d4">
+      <img class="media" src="./evidence/magazine/vogue/vogue-2026-manicure-colors-hero.webp" alt="Icy Chromatics">
+<div class="card-body">
+<span class="ordinal">05</span>
+      <h3>Icy Chromatics</h3>
+<p>冰蓝、奶白和银灰负责清冷感；金色与深紫用来增加节日和夜间氛围。</p>
+      <small>VOGUE · ALLURE · COSMOPOLITAN 均有相关表达</small>
+</div>
+</article>
+</div>
+</section>
+<section class="slide coral hatch" aria-label="Magazine article insights">
+<header>
+<div class="eyebrow ink">02 / HOW EDITORS TALK ABOUT NAILS</div>
+<h2>3 CONTENT ANGLES FOR MAKARTT</h2>
+<p>把编辑趋势直接翻译成品牌可用的内容方向</p>
+</header>
+<div class="magazine-grid">
+<article class="magazine-card reveal d1">
+      <img class="media" src="./evidence/magazine/vogue/vogue-2026-manicure-colors-hero.webp" alt="10 Manicure Colors and Trends to Try in 2026">
+<div class="magazine-copy">
+<h3>Vogue</h3>
+      <h4>10 Manicure Colors and Trends to Try in 2026</h4>
+<small>2026-01-14</small>
+<p>Vogue 强调按个人风格选择：奶白、蓝色、炭灰和大地色可以同时存在。品牌不必只押一个大趋势，可以用多色系列满足不同气质。</p>
+      <div class="tags">
+<span>Personal Style</span>
+<span>Glass Finish</span>
+<span>Polka Dots</span>
+<span>Charcoal Gray</span>
+<span>Milky White</span>
+<span>Blue</span>
+</div>
+      <a href="https://www.vogue.com/article/manicure-colors-2026" target="_blank" rel="noreferrer">查看原文 ↗</a>
+</div>
+</article>
+<article class="magazine-card reveal d2">
+      <img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-hero.webp" alt="The French Manicures of 2026 Are Extra-Celestial">
+<div class="magazine-copy">
+<h3>Allure</h3>
+      <h4>The French Manicures of 2026 Are Extra-Celestial</h4>
+<small>2026-01-30</small>
+<p>Allure 把法式美甲变得更有趣：细边、猫眼、镜面和 3D 都可以加入。适合做“一个法式，四种升级方式”的教程内容。</p>
+      <div class="tags">
+<span>Extra-Celestial French</span>
+<span>Playful Imperfection</span>
+<span>Mixed Texture</span>
+<span>Icy Blue</span>
+<span>Silver</span>
+<span>Gold</span>
+</div>
+      <a href="https://www.allure.com/story/french-tip-nail-designs-2026" target="_blank" rel="noreferrer">查看原文 ↗</a>
+</div>
+</article>
+<article class="magazine-card reveal d3">
+      <img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-hero.avif" alt="Presenting the Best January Nail Ideas for All Your Winter Manicures">
+<div class="magazine-copy">
+<h3>Cosmopolitan</h3>
+      <h4>Presenting the Best January Nail Ideas for All Your Winter Manicures</h4>
+<small>2026-01-06</small>
+<p>Cosmopolitan 更重视一月氛围感：雪感、冰蓝、金属动物纹和柔和少女元素，都适合做冬季灵感合集。</p>
+      <div class="tags">
+<span>Snowy</span>
+<span>Coquette Winter</span>
+<span>Metallic Animal Print</span>
+<span>Icy Blue</span>
+<span>Milky White</span>
+<span>Gold</span>
+</div>
+      <a href="https://www.cosmopolitan.com/style-beauty/beauty/a69912943/january-nail-ideas/" target="_blank" rel="noreferrer">查看原文 ↗</a>
+</div>
+</article>
+</div>
+</section>
+<section class="slide ink" aria-label="Colors and techniques">
+<div class="split-title">
+<div class="eyebrow">03 / BRAND COLOR + FINISH MENU</div>
+<h2>JANUARY<br>COLOR +<br>FINISH MENU</h2>
+</div>
+<div class="color-grid">
+<div class="swatch reveal d1" style="background:#F2EFE7">
+<b>Milky White</b>
+<small>#F2EFE7</small>
+</div>
+<div class="swatch reveal d2" style="background:#B9D7E8">
+<b>Icy Blue</b>
+<small>#B9D7E8</small>
+</div>
+<div class="swatch reveal d3" style="background:#3E4349">
+<b>Charcoal Gray</b>
+<small>#3E4349</small>
+</div>
+<div class="swatch reveal d4" style="background:#C7CBD1">
+<b>Silver Chrome</b>
+<small>#C7CBD1</small>
+</div>
+<div class="swatch reveal d1" style="background:#C5A05A">
+<b>Gold Accent</b>
+<small>#C5A05A</small>
+</div>
+<div class="swatch reveal d2" style="background:#57344F">
+<b>Eggplant</b>
+<small>#57344F</small>
+</div>
+</div>
+<div class="technique-grid">
+<article class="technique reveal d1">
+<img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-01.webp" alt="Velvet Cat-eye">
+<h3>Velvet Cat-eye</h3>
+<p>用磁吸光带做出会移动的冰蓝或银灰光泽，最适合短视频近景。</p>
+</article>
+<article class="technique reveal d2">
+<img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif" alt="Glass / Sheer Layering">
+<h3>Glass / Sheer Layering</h3>
+<p>用半透明底色叠加奶白或冰霜封层，做出干净、通透的冬季效果。</p>
+</article>
+<article class="technique reveal d3">
+<img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-hero.webp" alt="Mixed-Texture French">
+<h3>Mixed-Texture French</h3>
+<p>在细法式里加入镜面、猫眼或 3D 小细节，让经典款更有新鲜感。</p>
+</article>
+<article class="technique reveal d4">
+<img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-coquette.avif" alt="Metallic Accent">
+<h3>Metallic Accent</h3>
+<p>只在局部加入金银镜面或金属纹，既有节日感又不会太夸张。</p>
+</article>
+</div>
+</section>
+<section class="slide cream data-slide" aria-label="Google Trends">
+<header>
+<div class="eyebrow">04 / WHAT PEOPLE ARE SEARCHING</div>
+<h2>SEARCH DEMAND TO ACT ON</h2>
+<p>US GOOGLE SEARCH · JANUARY 2026 · 用真实搜索需求判断内容优先级</p>
+</header>
+<div class="data-head">
+<span>
+</span>
+<b>KEYWORD</b>
+<em>TYPE</em>
+<strong>INTEREST</strong>
+<strong>CHANGE</strong>
+</div>
+<div class="data-table">
+<div class="data-row reveal d1">
+<span>★</span>
+<b>ipolish digital nails</b>
+<em>Rising</em>
+<strong>Rank 1</strong>
+<strong>Breakout</strong>
+</div>
+<div class="data-row reveal d2">
+<span>★</span>
+<b>pink valentines nails</b>
+<em>Rising</em>
+<strong>Rank 2</strong>
+<strong>+4,900%</strong>
+</div>
+<div class="data-row reveal d3">
+<span>★</span>
+<b>valentine nail designs</b>
+<em>Rising</em>
+<strong>Rank 5</strong>
+<strong>+2,600%</strong>
+</div>
+<div class="data-row reveal d4">
+<span>★</span>
+<b>simple valentines nails</b>
+<em>Rising</em>
+<strong>Rank 7</strong>
+<strong>+2,250%</strong>
+</div>
+<div class="data-row reveal d1">
+<span>·</span>
+<b>nail inspo 2026</b>
+<em>Rising</em>
+<strong>Rank 18</strong>
+<strong>+750%</strong>
+</div>
+<div class="data-row reveal d2">
+<span>·</span>
+<b>mardi gras nails</b>
+<em>Rising</em>
+<strong>Rank 21</strong>
+<strong>+550%</strong>
+</div>
+<div class="data-row reveal d3">
+<span>★</span>
+<b>nail colors for january</b>
+<em>Rising</em>
+<strong>Rank 23</strong>
+<strong>+400%</strong>
+</div>
+<div class="data-row reveal d4">
+<span>★</span>
+<b>press on nails</b>
+<em>Top</em>
+<strong>Index 4</strong>
+<strong>—</strong>
+</div>
+<div class="data-row reveal d1">
+<span>·</span>
+<b>short nails</b>
+<em>Top</em>
+<strong>Index 3</strong>
+<strong>—</strong>
+</div>
+<div class="data-row reveal d2">
+<span>★</span>
+<b>pink nails</b>
+<em>Top</em>
+<strong>Index 3</strong>
+<strong>—</strong>
+</div>
+</div>
+<div class="star-note">★ 建议优先做内容或商品承接：增长快、跨平台呼应，或有明确销售机会</div>
+</section>
+<section class="slide ink" aria-label="TikTok">
+<header>
+<div class="eyebrow">05 / WHAT PEOPLE STOP TO WATCH</div>
+<h2>5 VIDEOS WINNING ATTENTION</h2>
+<p>JANUARY NAILS TOP 5 · 点击封面查看原视频</p>
+</header>
+<div class="video-grid">
+<a class="video-card reveal d1" href="https://www.tiktok.com/@nailsbyaran/video/7593406392698932510" target="_blank" rel="noreferrer">
+      <div class="video-thumb">
+<img class="media" src="./evidence/tiktok/01-nailsbyaran-cover.png" alt="Red and gold January manicure process">
+<span>▶</span>
+</div>
+<h3>@nailsbyaran</h3>
+      <div class="metric-row">
+<span>
+<b>2,300,000</b>
+<small>VIEWS</small>
+</span>
+<span>
+<b>387,800</b>
+<small>LIKES</small>
+</span>
+<span>
+<b>361</b>
+<small>COMMENTS</small>
+</span>
+</div>
+<p>Simple January → pink/red transition</p>
+<small class="note">长过程加上节前换色预告，让观众愿意停留并等待结果。</small>
+</a>
+<a class="video-card reveal d2" href="https://www.tiktok.com/@lifewithsol_/video/7598421329037118750" target="_blank" rel="noreferrer">
+      <div class="video-thumb">
+<img class="media" src="./evidence/tiktok/02-lifewithsol-cover.png" alt="Blue cat-eye January nails">
+<span>▶</span>
+</div>
+<h3>@lifewithsol_</h3>
+      <div class="metric-row">
+<span>
+<b>4,100,000</b>
+<small>VIEWS</small>
+</span>
+<span>
+<b>241,800</b>
+<small>LIKES</small>
+</span>
+<span>
+<b>558</b>
+<small>COMMENTS</small>
+</span>
+</div>
+<p>Blue cat-eye January nails</p>
+<small class="note">猫眼光线在镜头中非常明显，天然适合收藏和模仿。</small>
+</a>
+<a class="video-card reveal d3" href="https://www.tiktok.com/@mittzy_baybee/video/7593113942940044558" target="_blank" rel="noreferrer">
+      <div class="video-thumb">
+<img class="media" src="./evidence/tiktok/03-mittzy-baybee-cover.png" alt="Blue chrome and polka-dot Gel-X nails">
+<span>▶</span>
+</div>
+<h3>@mittzy_baybee</h3>
+      <div class="metric-row">
+<span>
+<b>1,200,000</b>
+<small>VIEWS</small>
+</span>
+<span>
+<b>42,200</b>
+<small>LIKES</small>
+</span>
+<span>
+<b>223</b>
+<small>COMMENTS</small>
+</span>
+</div>
+<p>Chrome Gel-X + polka dots</p>
+<small class="note">6 秒直接展示成品，节奏快、信息集中，容易重复播放。</small>
+</a>
+<a class="video-card reveal d4" href="https://www.tiktok.com/@callahanrahm/video/7592411648065850638" target="_blank" rel="noreferrer">
+      <div class="video-thumb">
+<img class="media" src="./evidence/tiktok/04-callahanrahm-cover.png" alt="Leopard French January manicure">
+<span>▶</span>
+</div>
+<h3>@callahanrahm</h3>
+      <div class="metric-row">
+<span>
+<b>501,300</b>
+<small>VIEWS</small>
+</span>
+<span>
+<b>11,000</b>
+<small>LIKES</small>
+</span>
+<span>
+<b>191</b>
+<small>COMMENTS</small>
+</span>
+</div>
+<p>January waiting room for Valentine</p>
+<small class="note">用一月过渡到情人节的故事，让豹纹法式有了季节理由。</small>
+</a>
+<a class="video-card reveal d4" href="https://www.tiktok.com/@yuunleeee/video/7593680414368173330" target="_blank" rel="noreferrer">
+      <div class="video-thumb">
+<img class="media" src="./evidence/tiktok/05-yuunleeee-cover.png" alt="DIY short striped and dotted nails">
+<span>▶</span>
+</div>
+<h3>@yuunleeee</h3>
+      <div class="metric-row">
+<span>
+<b>94,500</b>
+<small>VIEWS</small>
+</span>
+<span>
+<b>11,000</b>
+<small>LIKES</small>
+</span>
+<span>
+<b>65</b>
+<small>COMMENTS</small>
+</span>
+</div>
+<p>DIY short nails — January</p>
+<small class="note">短甲、条纹和圆点步骤简单，适合 DIY 用户跟做。</small>
+</a>
+</div>
+</section>
+<section class="slide cream hatch data-slide pin-slide" aria-label="Pinterest Trends">
+<header>
+<div class="eyebrow">06 / WHAT PEOPLE ARE SAVING</div>
+<h2>SAVED LOOKS TO WATCH</h2>
+<p>US PINTEREST · JANUARY 2026 · 收藏趋势反映下一步想做的款式</p>
+</header>
+<div class="pin-head">
+<span>
+</span>
+<b>KEYWORD</b>
+<strong>VOLUME</strong>
+<em>WEEKLY</em>
+<em>MONTHLY</em>
+<em>YEARLY</em>
+</div>
+<div class="pin-table">
+<div class="pin-row reveal d1">
+<span>★</span>
+<b>valentines nails</b>
+<strong>Index 100</strong>
+<em>+40%</em>
+<em>+1,500%</em>
+<em>+200%</em>
+</div>
+<div class="pin-row reveal d2">
+<span>★</span>
+<b>january nails</b>
+<strong>Index 29</strong>
+<em>-70%</em>
+<em>+90%</em>
+<em>+40%</em>
+</div>
+<div class="pin-row reveal d3">
+<span>·</span>
+<b>pink nails</b>
+<strong>Index 15</strong>
+<em>+4%</em>
+<em>+100%</em>
+<em>-5%</em>
+</div>
+<div class="pin-row reveal d4">
+<span>★</span>
+<b>french tip nails</b>
+<strong>Index 13</strong>
+<em>-4%</em>
+<em>+20%</em>
+<em>+60%</em>
+</div>
+<div class="pin-row reveal d1">
+<span>·</span>
+<b>short nails</b>
+<strong>Index 12</strong>
+<em>-10%</em>
+<em>+40%</em>
+<em>+30%</em>
+</div>
+<div class="pin-row reveal d2">
+<span>★</span>
+<b>neutral nails</b>
+<strong>Index 9</strong>
+<em>-90%</em>
+<em>+300%</em>
+<em>+100%</em>
+</div>
+<div class="pin-row reveal d3">
+<span>★</span>
+<b>polka dot nails</b>
+<strong>Index 8</strong>
+<em>-8%</em>
+<em>+20%</em>
+<em>+600%</em>
+</div>
+<div class="pin-row reveal d4">
+<span>★</span>
+<b>cat eye nails</b>
+<strong>Index 8</strong>
+<em>+10%</em>
+<em>+3%</em>
+<em>+20%</em>
+</div>
+<div class="pin-row reveal d1">
+<span>★</span>
+<b>blue nails</b>
+<strong>Index 8</strong>
+<em>-20%</em>
+<em>+50%</em>
+<em>+3%</em>
+</div>
+<div class="pin-row reveal d2">
+<span>·</span>
+<b>chrome nails</b>
+<strong>Index 5</strong>
+<em>-20%</em>
+<em>-5%</em>
+<em>-30%</em>
+</div>
+<div class="pin-row reveal d3">
+<span>·</span>
+<b>baddie nails</b>
+<strong>Index 5</strong>
+<em>-20%</em>
+<em>+20%</em>
+<em>+400%</em>
+</div>
+<div class="pin-row reveal d4">
+<span>★</span>
+<b>simple valentines nails</b>
+<strong>Index 5</strong>
+<em>+40%</em>
+<em>+10,000%+</em>
+<em>+100%</em>
+</div>
+</div>
+</section>
+<section class="slide cream" aria-label="Marketing calendar">
+<header>
+<div class="eyebrow">07 / WHEN THE BRAND SHOULD SPEAK</div>
+<h2>JANUARY 2027 CAMPAIGN CALENDAR</h2>
+<p>点击事件标题查看来源 · 每个节点都对应一个可执行内容主题</p>
+</header>
+<div class="event-grid">
+<article class="event reveal d1">
+<time>2027-01-01</time>
+<small>HOLIDAY / RESET</small>
+<h3>
+<a href="https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noreferrer">New Year&#x27;s Day ↗</a>
+</h3>
+<p>主推奶白、裸色和护理型内容，主题用“New Year Nail Reset”。</p>
+</article>
+<article class="event reveal d2">
+<time>2027-01-06/09</time>
+<small>BEAUTY TECH</small>
+<h3>
+<a href="https://www.ces.tech/about-ces/about-ces/" target="_blank" rel="noreferrer">CES 2027 ↗</a>
+</h3>
+<p>用猫眼移动光、AI 选色或快速教程，讲清 Makartt 的“未来感美甲”。</p>
+</article>
+<article class="event reveal d3">
+<time>2027-01-10</time>
+<small>ENTERTAINMENT</small>
+<h3>
+<a href="https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/" target="_blank" rel="noreferrer">84th Golden Globes ↗</a>
+</h3>
+<p>当天快速跟进明星红毯美甲，24 小时内发布平替色和复刻教程。</p>
+</article>
+<article class="event reveal d4">
+<time>2027-01-10/12</time>
+<small>RETAIL</small>
+<h3>
+<a href="https://nrfbigshow.nrf.com/attend/retails-big-show-overview" target="_blank" rel="noreferrer">NRF 2027 ↗</a>
+</h3>
+<p>用套装、搭配购和达人演示，展示 Makartt 如何让选款更简单。</p>
+</article>
+<article class="event reveal d1">
+<time>2027-01-16/31</time>
+<small>SPORTS</small>
+<h3>
+<a href="https://www.nfl.com/news/2026-27-national-football-league-important-dates" target="_blank" rel="noreferrer">NFL Playoffs ↗</a>
+</h3>
+<p>用可替换色块做球队色灵感，不直接使用受限队标。</p>
+</article>
+<article class="event reveal d2">
+<time>2027-01-18</time>
+<small>FEDERAL HOLIDAY</small>
+<h3>
+<a href="https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noreferrer">MLK Jr. Day ↗</a>
+</h3>
+<p>不做节日促销；如发声，重点支持 Black nail artists 与社区合作。</p>
+</article>
+<article class="event reveal d3">
+<time>2027-01-21/31</time>
+<small>FILM / CULTURE</small>
+<h3>
+<a href="https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/" target="_blank" rel="noreferrer">Sundance Film Festival ↗</a>
+</h3>
+<p>用炭灰、冰蓝和半透明质感做“Indie Winter Nails”编辑感内容。</p>
+</article>
+</div>
+</section>
+<section class="slide ink" aria-label="Predicted trend board">
+<header>
+<div class="eyebrow">08 / WHAT MAKARTT SHOULD LEAD</div>
+<h2>4 LOOKS TO PUT IN MARKET</h2>
+<p>结合媒体、搜索和社媒信号，建议品牌重点押注的 4 个款式</p>
+</header>
+<div class="trend-grid">
+<article class="trend-card reveal d1">
+<div class="trend-images">
+<img class="media" src="./evidence/pinterest/cat-eye-01.jpg" alt="Icy Magnetic French">
+<img class="media" src="./evidence/pinterest/cat-eye-02.jpg" alt="Icy Magnetic French">
+<img class="media" src="./evidence/magazine/allure/allure-2026-french-manicure-hero.webp" alt="Icy Magnetic French">
+</div>
+<div class="trend-copy">
+<span>HIGH CONFIDENCE</span>
+<h3>Icy Magnetic French</h3>
+<p>冰蓝猫眼既有镜头表现力，又能通过细法式降低日常佩戴门槛。适合主推“会移动的冬日光感”。</p>
+<small>媒体 + PINTEREST + TIKTOK</small>
+</div>
+</article>
+<article class="trend-card reveal d2">
+<div class="trend-images">
+<img class="media" src="./evidence/pinterest/polka-dot-01.jpg" alt="Polka Dot Frost">
+<img class="media" src="./evidence/pinterest/polka-dot-02.jpg" alt="Polka Dot Frost">
+<img class="media" src="./evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif" alt="Polka Dot Frost">
+</div>
+<div class="trend-copy">
+<span>HIGH CONFIDENCE</span>
+<h3>Polka Dot Frost</h3>
+<p>圆点搜索持续增长，搭配奶白和冰蓝后更有冬季感。款式简单，适合 DIY 教程和多配色系列。</p>
+<small>三家媒体 + PINTEREST</small>
+</div>
+</article>
+<article class="trend-card reveal d3">
+<div class="trend-images">
+<img class="media" src="./evidence/pinterest/neutral-01.jpg" alt="Quiet Neutral Reset">
+<img class="media" src="./evidence/pinterest/neutral-02.jpg" alt="Quiet Neutral Reset">
+<img class="media" src="./evidence/magazine/vogue/vogue-2026-manicure-colors-02.webp" alt="Quiet Neutral Reset">
+</div>
+<div class="trend-copy">
+<span>HIGH CONFIDENCE</span>
+<h3>Quiet Neutral Reset</h3>
+<p>奶白和裸色符合一月“重新开始”的情绪，也最容易覆盖通勤、短甲和日常用户。</p>
+<small>媒体 + PINTEREST</small>
+</div>
+</article>
+<article class="trend-card reveal d4">
+<div class="trend-images">
+<img class="media" src="./evidence/pinterest/simple-valentine-01.jpg" alt="Valentine Waiting Room">
+<img class="media" src="./evidence/pinterest/simple-valentine-02.jpg" alt="Valentine Waiting Room">
+<img class="media" src="./evidence/tiktok/04-callahanrahm-cover.png" alt="Valentine Waiting Room">
+</div>
+<div class="trend-copy">
+<span>HIGH CONFIDENCE</span>
+<h3>Valentine Waiting Room</h3>
+<p>情人节搜索从一月就开始上升。建议先用奶粉底色预热，再逐步加入爱心、红色和水钻。</p>
+<small>GOOGLE + PINTEREST + TIKTOK</small>
+</div>
+</article>
+</div>
+</section>
+<section class="slide coral hatch product-slide" aria-label="Product opportunity">
+<header>
+<div class="eyebrow ink">09 / PRODUCT + MARKETING</div>
+<h2>4 EASY PRODUCT PLANS</h2>
+<p>推荐产品 · 对应风格 · AMAZON 站内优化 · KOL / 社媒内容</p>
+</header>
+<div class="product-grid">
+<article class="product-card reveal d1">
+<span class="card-no">01</span>
+<h3>Milky Reset Duo</h3>
+<div class="style-line">风格：奶白 · 果冻感 · 短甲通勤</div>
+<div class="product-pair">
+<div class="sku-row">
+<b>C2138 · Milky White Gel</b>
+<a href="https://www.amazon.com/dp/B0G3GHGB84" target="_blank" rel="noreferrer">ASIN B0G3GHGB84 ↗</a>
+<small>30D 1,048</small>
+</div>
+<div class="sku-row">
+<b>C2140 · Milky Pink Gel</b>
+<a href="https://www.amazon.com/dp/B0G3GK6R1N" target="_blank" rel="noreferrer">ASIN B0G3GK6R1N ↗</a>
+<small>30D 1,266</small>
+</div>
+</div>
+<div class="channel-block">
+<h4>AMAZON 站内</h4>
+<p>标题和五点加入 milky jelly、sheer pink、January neutral nails；主图增加单层/双层和短甲效果。</p>
+</div>
+<div class="channel-block">
+<h4>KOL / 社媒</h4>
+<p>3 秒前后对比 → 单层/双层试色 → 3 套通勤穿搭 → 引导收藏色号。</p>
+</div>
+</article>
+<article class="product-card reveal d2">
+<span class="card-no">02</span>
+<h3>Icy Cat-eye French</h3>
+<div class="style-line">风格：冰蓝猫眼 · 细法式 · 移动光感</div>
+<div class="product-pair">
+<div class="sku-row">
+<b>C2119 · Glass Cat Eye Gel</b>
+<a href="https://www.amazon.com/dp/B0G3GRD1K2" target="_blank" rel="noreferrer">ASIN B0G3GRD1K2 ↗</a>
+<small>30D 345</small>
+</div>
+<div class="sku-row">
+<b>G0570 · 5pcs Liner Brushes</b>
+<a href="https://www.amazon.com/dp/B0BRKSK745" target="_blank" rel="noreferrer">ASIN B0BRKSK745 ↗</a>
+<small>30D 349</small>
+</div>
+</div>
+<div class="channel-block">
+<h4>AMAZON 站内</h4>
+<p>做 Cat-eye French 搭配购；视频直接展示磁铁角度、细法式画法和移动光效。</p>
+</div>
+<div class="channel-block">
+<h4>KOL / 社媒</h4>
+<p>光线移动特写 → 整甲猫眼 vs. 猫眼法式 → 30 秒拆解磁铁和拉线笔步骤。</p>
+</div>
+</article>
+<article class="product-card reveal d3">
+<span class="card-no">03</span>
+<h3>Polka Dot Press-on</h3>
+<div class="style-line">风格：奶白底 · 蓝色圆点 · 轻复古</div>
+<div class="product-pair">
+<div class="sku-row">
+<b>F0950 · Press-on Tools Kit</b>
+<a href="https://www.amazon.com/dp/B0GFF49FRK" target="_blank" rel="noreferrer">ASIN B0GFF49FRK ↗</a>
+<small>30D 265</small>
+</div>
+<div class="sku-row">
+<b>C2138 · Milky White Gel</b>
+<a href="https://www.amazon.com/dp/B0G3GHGB84" target="_blank" rel="noreferrer">ASIN B0G3GHGB84 ↗</a>
+<small>30D 1,048</small>
+</div>
+</div>
+<div class="channel-block">
+<h4>AMAZON 站内</h4>
+<p>主图展示“工具包 → 完成甲片”；加入 press-on design kit、polka dot nail art 等场景词。</p>
+</div>
+<div class="channel-block">
+<h4>KOL / 社媒</h4>
+<p>一套工具做 3 种点点款 → 每款只讲 3 步 → 结尾投票选择下一款配色。</p>
+</div>
+</article>
+<article class="product-card reveal d4">
+<span class="card-no">04</span>
+<h3>Valentine Add-on</h3>
+<div class="style-line">风格：奶粉底 · 爱心/水钻 · 小面积点缀</div>
+<div class="product-pair">
+<div class="sku-row">
+<b>C2140 · Milky Pink Gel</b>
+<a href="https://www.amazon.com/dp/B0G3GK6R1N" target="_blank" rel="noreferrer">ASIN B0G3GK6R1N ↗</a>
+<small>30D 1,266</small>
+</div>
+<div class="sku-row">
+<b>C0847 · Rhinestone Glue</b>
+<a href="https://www.amazon.com/dp/B0868BTPYW" target="_blank" rel="noreferrer">ASIN B0868BTPYW ↗</a>
+<small>30D 25,170</small>
+</div>
+</div>
+<div class="channel-block">
+<h4>AMAZON 站内</h4>
+<p>两条 Listing 互相加入搭配购；A+ 增加爱心、水钻和小面积点缀的使用示例。</p>
+</div>
+<div class="channel-block">
+<h4>KOL / 社媒</h4>
+<p>先发布 January 奶粉裸甲 → 一周后只加爱心/水钻 → 同一底色升级 Valentine。</p>
+</div>
+</article>
+</div>
+<div class="catalog-note">SOURCE: MAKARTT AMAZON US SALES DASHBOARD · 30-DAY SALES AS OF 2026-08-03</div>
+</section>
+</main>
+</div>
+  <div class="progress" id="progress">
+</div>
+<nav class="controls" aria-label="Slide navigation">
+<button id="prev" aria-label="Previous">←</button>
+<span id="counter">01 / 10</span>
+<button id="next" aria-label="Next">→</button>
+</nav>
+  <script>
+    /* === FIXED-STAGE PRESENTATION CONTROLLER === */
+    class Deck{constructor(){this.slides=[...document.querySelectorAll('.slide')];this.index=0;this.stage=document.getElementById('deckStage');this.touchX=0;this.wheelLock=false;this.scale();addEventListener('resize',()=>this.scale());addEventListener('keydown',e=>this.key(e));addEventListener('wheel',e=>this.wheel(e),{passive:true});addEventListener('touchstart',e=>this.touchX=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-this.touchX;if(Math.abs(dx)>50)this.show(this.index+(dx<0?1:-1))},{passive:true});document.getElementById('prev').onclick=()=>this.show(this.index-1);document.getElementById('next').onclick=()=>this.show(this.index+1);this.show(Number(location.hash.slice(1))-1||0)}scale(){const k=Math.min(innerWidth/1920,innerHeight/1080),x=(innerWidth-1920*k)/2,y=(innerHeight-1080*k)/2;this.stage.style.transform=`translate(${x}px,${y}px) scale(${k})`}key(e){if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();this.show(this.index+1)}if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();this.show(this.index-1)}if(e.key==='Home')this.show(0);if(e.key==='End')this.show(9)}wheel(e){if(this.wheelLock||Math.abs(e.deltaY)<12)return;this.wheelLock=true;this.show(this.index+(e.deltaY>0?1:-1));setTimeout(()=>this.wheelLock=false,550)}show(n){this.index=Math.max(0,Math.min(n,this.slides.length-1));this.slides.forEach((s,i)=>{s.classList.toggle('active',i===this.index);s.classList.toggle('visible',i===this.index)});document.getElementById('counter').textContent=`${String(this.index+1).padStart(2,'0')} / 10`;document.getElementById('progress').style.width=`${(this.index+1)*10}%`;history.replaceState(null,'',`#${this.index+1}`)}}new Deck();
+  </script>
+</body>
+</html>
