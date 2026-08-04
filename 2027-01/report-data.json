@@ -1,0 +1,954 @@
+{
+  "metadata": {
+    "target_year": 2027,
+    "target_month": 1,
+    "target_month_name": "January",
+    "market": "US",
+    "historical_start": "2026-01-01",
+    "historical_end": "2026-01-31",
+    "forecast_start": "2027-01-01",
+    "forecast_end": "2027-01-31",
+    "generated_at": "2026-08-03",
+    "product_catalog": "evidence/product-catalog/makartt-sales-2026-08-03.xlsx",
+    "brand_priorities": null
+  },
+  "blocked_sources": [],
+  "sources": [
+    {
+      "id": "mag-vogue-2026-01",
+      "page": 3,
+      "platform": "Vogue",
+      "title": "10 Manicure Colors and Trends to Try in 2026",
+      "url": "https://www.vogue.com/article/manicure-colors-2026",
+      "published_at": "2026-01-14",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/magazine/vogue/vogue-2026-manicure-colors-hero.webp",
+      "evidence": "文章提出 charcoal gray、milky white、blue、earthy hues，以及 glitter、metallic、semi-transparent glass finishes。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "mag-allure-2026-01",
+      "page": 3,
+      "platform": "Allure",
+      "title": "The French Manicures of 2026 Are Extra-Celestial",
+      "url": "https://www.allure.com/story/french-tip-nail-designs-2026",
+      "published_at": "2026-01-30",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/magazine/allure/allure-2026-french-manicure-hero.webp",
+      "evidence": "文章将 2026 French manicure 定义为更艺术、更不追求完美，重点包括 micro tips、chrome、glass、mixed textures、velvet cat-eye 与 3D gel。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "mag-cosmo-2026-01",
+      "page": 3,
+      "platform": "Cosmopolitan",
+      "title": "Presenting the Best January Nail Ideas for All Your Winter Manicures",
+      "url": "https://www.cosmopolitan.com/style-beauty/beauty/a69912943/january-nail-ideas/",
+      "published_at": "2026-01-06",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-hero.avif",
+      "evidence": "文章归纳 snowy、coquette、stocking texture、metallic animal print、gold accents、deer print 与 icy blue 七个 January 方向。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-opm-2027-01",
+      "page": 8,
+      "platform": "US Office of Personnel Management",
+      "title": "2027 Federal Holiday Schedule",
+      "url": "https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "2027-01-01 为 New Year's Day；2027-01-18 为 Birthday of Martin Luther King, Jr.。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-ces-2027-01",
+      "page": 8,
+      "platform": "CES",
+      "title": "CES Future Show Dates",
+      "url": "https://www.ces.tech/about-ces/about-ces/",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "CES 2027 官方日期为 2027-01-06 至 2027-01-09，品类包含 Beauty Tech、Fashion Tech、AI 等。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-nrf-2027-01",
+      "page": 8,
+      "platform": "National Retail Federation",
+      "title": "NRF 2027: Retail's Big Show Overview",
+      "url": "https://nrfbigshow.nrf.com/attend/retails-big-show-overview",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "NRF 2027 于 2027-01-10 至 2027-01-12 在纽约 Javits Center 举行。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-golden-globes-2027-01",
+      "page": 8,
+      "platform": "Golden Globes",
+      "title": "The 84th Annual Golden Globes Timetable",
+      "url": "https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/",
+      "published_at": "2026-05-07",
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "第 84 届 Golden Globes 将于 2027-01-10 举行并在 CBS 与 Paramount+ 播出。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-nfl-2027-01",
+      "page": 8,
+      "platform": "NFL",
+      "title": "2026-27 National Football League Important Dates",
+      "url": "https://www.nfl.com/news/2026-27-national-football-league-important-dates",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "NFL 官方列出 1/16-18 Wild Card、1/23-24 Divisional Playoffs、1/31 AFC/NFC Championship。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "event-sundance-2027-01",
+      "page": 8,
+      "platform": "Sundance Institute",
+      "title": "2027 Sundance Film Festival To Take Place January 21-31",
+      "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+      "published_at": "2026-02-24",
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "2027 Sundance Film Festival 将于 2027-01-21 至 2027-01-31 在 Boulder, Colorado 举行。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "gt-nail-2026-01",
+      "page": 5,
+      "platform": "Google Trends",
+      "title": "Nail topic — US Related queries, January 2026",
+      "url": "https://trends.google.com/trends/explore?date=2026-01-01%202026-01-31&geo=US&q=%2Fm%2F023j4r&hl=en",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "官方界面显示 Nail topic、US、2026-01-01 至 2026-01-31；逐页核验 25 条 Rising 与 25 条 Top queries。Top 的 Interest 为相对指数，Rising 展示排名与 Change。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "tt-nailsbyaran-2026-01",
+      "page": 6,
+      "platform": "TikTok",
+      "title": "January nails has been simple",
+      "url": "https://www.tiktok.com/@nailsbyaran/video/7593406392698932510",
+      "published_at": "2026-01-10",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/tiktok/01-nailsbyaran-cover.png",
+      "evidence": "官方页面显示 2,300,000 views、387,800 likes、361 comments；工作日 manicure 过程与即将转向 pink/red 的叙事。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "tt-lifewithsol-2026-01",
+      "page": 6,
+      "platform": "TikTok",
+      "title": "Blue cat-eye January nails",
+      "url": "https://www.tiktok.com/@lifewithsol_/video/7598421329037118750",
+      "published_at": "2026-01-23",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/tiktok/02-lifewithsol-cover.png",
+      "evidence": "官方页面显示 4,100,000 views、241,800 likes、558 comments、40,641 favorites；蓝色 cat-eye 视觉。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "tt-mittzy-2026-01",
+      "page": 6,
+      "platform": "TikTok",
+      "title": "January chrome Gel-X nail inspo",
+      "url": "https://www.tiktok.com/@mittzy_baybee/video/7593113942940044558",
+      "published_at": "2026-01-09",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/tiktok/03-mittzy-baybee-cover.png",
+      "evidence": "官方页面显示 1,200,000 views、42,200 likes、223 comments、5,878 favorites；6 秒 chrome/Gel-X 快速展示。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "tt-callahan-2026-01",
+      "page": 6,
+      "platform": "TikTok",
+      "title": "January waiting room until Valentine's nails",
+      "url": "https://www.tiktok.com/@callahanrahm/video/7592411648065850638",
+      "published_at": "2026-01-07",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/tiktok/04-callahanrahm-cover.png",
+      "evidence": "官方页面显示 501,300 views、11,000 likes、191 comments、2,819 favorites；明确表达 January 向 Valentine nail season 过渡。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "tt-yunlee-2026-01",
+      "page": 6,
+      "platform": "TikTok",
+      "title": "DIY short nails — January edition",
+      "url": "https://www.tiktok.com/@yuunleeee/video/7593680414368173330",
+      "published_at": "2026-01-10",
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/tiktok/05-yuunleeee-cover.png",
+      "evidence": "官方页面显示 94,500 views、11,000 likes、65 comments、1,482 favorites；DIY、short nails 与完整制作过程。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "pin-trends-2026-01",
+      "page": 7,
+      "platform": "Pinterest Trends",
+      "title": "US nails Top monthly trends ending 2026-01-31",
+      "url": "https://trends.pinterest.com/search/?country=US&endDate=2026-01-31&keywordsToInclude=nails&trendsPreset=1",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": null,
+      "evidence": "官方 Top monthly trends 前 50；Search Volume 以平台相对条形展示，本报告按条形宽度记录为 Volume Index（榜首=100），并保留 Weekly/Monthly/Yearly Change。",
+      "claim_type": "metric"
+    },
+    {
+      "id": "pin-img-cat-eye",
+      "page": 9,
+      "platform": "Pinterest",
+      "title": "Popular Pins — cat eye nails",
+      "url": "https://www.pinterest.com/search/pins/?q=cat%20eye%20nails",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/pinterest/cat-eye-01.jpg",
+      "evidence": "Pinterest Trends detail page 的 Popular Pins 入口返回的 cat eye nails 视觉素材。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "pin-img-polka-dot",
+      "page": 9,
+      "platform": "Pinterest",
+      "title": "Popular Pins — polka dot nails",
+      "url": "https://www.pinterest.com/search/pins/?q=polka%20dot%20nails",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/pinterest/polka-dot-01.jpg",
+      "evidence": "Pinterest 搜索中的 polka dot nails 热门视觉素材。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "pin-img-neutral",
+      "page": 9,
+      "platform": "Pinterest",
+      "title": "Popular Pins — neutral nails",
+      "url": "https://www.pinterest.com/search/pins/?q=neutral%20nails",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/pinterest/neutral-01.jpg",
+      "evidence": "Pinterest 搜索中的 neutral nails 热门视觉素材。",
+      "claim_type": "fact"
+    },
+    {
+      "id": "pin-img-simple-valentine",
+      "page": 9,
+      "platform": "Pinterest",
+      "title": "Popular Pins — simple valentines nails",
+      "url": "https://www.pinterest.com/search/pins/?q=simple%20valentines%20nails",
+      "published_at": null,
+      "collected_at": "2026-08-03",
+      "local_file": "evidence/pinterest/simple-valentine-01.jpg",
+      "evidence": "Pinterest 搜索中的 simple valentines nails 热门视觉素材。",
+      "claim_type": "fact"
+    }
+  ],
+  "pages": {
+    "page1": {
+      "trend_summary": "2027 年 1 月，美甲消费者会同时追求两种感觉：新年后的干净焕新，以及情人节前的轻甜预热。奶白、冰蓝猫眼和简单爱心将成为最容易传播的三类视觉。",
+      "business_opportunity": "Makartt 可以用奶白和裸色做常青底色，再叠加猫眼、细法式、圆点和爱心配件，让同一组产品覆盖新年焕新、红毯热点和情人节预热。"
+    },
+    "page2": {
+      "keywords": [
+        {
+          "name": "Frosted Sheers",
+          "summary": "奶白、冰蓝和半透明质感，让指尖看起来干净、轻盈，适合新年焕新内容。",
+          "frequency": "3/3 media",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "image": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif"
+        },
+        {
+          "name": "Metallic Magnetism",
+          "summary": "猫眼、丝绒闪和少量金属光，能在短视频里形成明显的移动光效。",
+          "frequency": "3/3 media",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "image": "evidence/magazine/allure/allure-2026-french-manicure-01.webp"
+        },
+        {
+          "name": "Mixed-Texture French",
+          "summary": "法式不再只有白边，可以加入猫眼、镜面、3D 和哑光对比，做出更有记忆点的细节。",
+          "frequency": "3/3 media",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "image": "evidence/magazine/allure/allure-2026-french-manicure-hero.webp"
+        },
+        {
+          "name": "Winter Prints",
+          "summary": "圆点、格纹、蕾丝和动物纹，让冬季美甲更像穿搭配饰，适合做系列化内容。",
+          "frequency": "3/3 media",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "image": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-coquette.avif"
+        },
+        {
+          "name": "Icy Chromatics",
+          "summary": "冰蓝、奶白和银灰负责清冷感；金色与深紫用来增加节日和夜间氛围。",
+          "frequency": "3/3 media",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "image": "evidence/magazine/vogue/vogue-2026-manicure-colors-hero.webp"
+        }
+      ]
+    },
+    "page3": {
+      "magazines": [
+        {
+          "magazine": "Vogue",
+          "article_title": "10 Manicure Colors and Trends to Try in 2026",
+          "published_at": "2026-01-14",
+          "cover_image": "evidence/magazine/vogue/vogue-2026-manicure-colors-hero.webp",
+          "article_images": [
+            "evidence/magazine/vogue/vogue-2026-manicure-colors-01.webp",
+            "evidence/magazine/vogue/vogue-2026-manicure-colors-02.webp"
+          ],
+          "viewpoint": "Vogue 强调按个人风格选择：奶白、蓝色、炭灰和大地色可以同时存在。品牌不必只押一个大趋势，可以用多色系列满足不同气质。",
+          "style_keywords": [
+            "Personal Style",
+            "Glass Finish",
+            "Polka Dots"
+          ],
+          "colors": [
+            "Charcoal Gray",
+            "Milky White",
+            "Blue",
+            "Forest Green"
+          ],
+          "techniques": [
+            "Metallic",
+            "Semi-transparent",
+            "Glitter"
+          ],
+          "url": "https://www.vogue.com/article/manicure-colors-2026",
+          "source_id": "mag-vogue-2026-01"
+        },
+        {
+          "magazine": "Allure",
+          "article_title": "The French Manicures of 2026 Are Extra-Celestial",
+          "published_at": "2026-01-30",
+          "cover_image": "evidence/magazine/allure/allure-2026-french-manicure-hero.webp",
+          "article_images": [
+            "evidence/magazine/allure/allure-2026-french-manicure-01.webp"
+          ],
+          "viewpoint": "Allure 把法式美甲变得更有趣：细边、猫眼、镜面和 3D 都可以加入。适合做“一个法式，四种升级方式”的教程内容。",
+          "style_keywords": [
+            "Extra-Celestial French",
+            "Playful Imperfection",
+            "Mixed Texture"
+          ],
+          "colors": [
+            "Icy Blue",
+            "Silver",
+            "Gold",
+            "Eggplant"
+          ],
+          "techniques": [
+            "Micro French",
+            "Chrome",
+            "Glass Tips",
+            "3D Gel",
+            "Velvet Cat-eye"
+          ],
+          "url": "https://www.allure.com/story/french-tip-nail-designs-2026",
+          "source_id": "mag-allure-2026-01"
+        },
+        {
+          "magazine": "Cosmopolitan",
+          "article_title": "Presenting the Best January Nail Ideas for All Your Winter Manicures",
+          "published_at": "2026-01-06",
+          "cover_image": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-hero.avif",
+          "article_images": [
+            "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif",
+            "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-coquette.avif"
+          ],
+          "viewpoint": "Cosmopolitan 更重视一月氛围感：雪感、冰蓝、金属动物纹和柔和少女元素，都适合做冬季灵感合集。",
+          "style_keywords": [
+            "Snowy",
+            "Coquette Winter",
+            "Metallic Animal Print"
+          ],
+          "colors": [
+            "Icy Blue",
+            "Milky White",
+            "Gold",
+            "Soft Brown"
+          ],
+          "techniques": [
+            "Frosted",
+            "Chrome",
+            "Foil",
+            "Sheer Stocking Texture"
+          ],
+          "url": "https://www.cosmopolitan.com/style-beauty/beauty/a69912943/january-nail-ideas/",
+          "source_id": "mag-cosmo-2026-01"
+        }
+      ]
+    },
+    "page4": {
+      "colors": [
+        {
+          "name": "Milky White",
+          "hex": "#F2EFE7",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Icy Blue",
+          "hex": "#B9D7E8",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Charcoal Gray",
+          "hex": "#3E4349",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01"
+          ]
+        },
+        {
+          "name": "Silver Chrome",
+          "hex": "#C7CBD1",
+          "source_ids": [
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Gold Accent",
+          "hex": "#C5A05A",
+          "source_ids": [
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Eggplant",
+          "hex": "#57344F",
+          "source_ids": [
+            "mag-allure-2026-01",
+            "mag-vogue-2026-01"
+          ]
+        }
+      ],
+      "techniques": [
+        {
+          "name": "Velvet Cat-eye",
+          "summary": "用磁吸光带做出会移动的冰蓝或银灰光泽，最适合短视频近景。",
+          "image": "evidence/magazine/allure/allure-2026-french-manicure-01.webp",
+          "source_ids": [
+            "mag-allure-2026-01"
+          ]
+        },
+        {
+          "name": "Glass / Sheer Layering",
+          "summary": "用半透明底色叠加奶白或冰霜封层，做出干净、通透的冬季效果。",
+          "image": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Mixed-Texture French",
+          "summary": "在细法式里加入镜面、猫眼或 3D 小细节，让经典款更有新鲜感。",
+          "image": "evidence/magazine/allure/allure-2026-french-manicure-hero.webp",
+          "source_ids": [
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        },
+        {
+          "name": "Metallic Accent",
+          "summary": "只在局部加入金银镜面或金属纹，既有节日感又不会太夸张。",
+          "image": "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-coquette.avif",
+          "source_ids": [
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ]
+        }
+      ]
+    },
+    "page5": {
+      "topic": "/m/023j4r",
+      "queries": [
+        {
+          "keyword": "ipolish digital nails",
+          "query_type": "Rising",
+          "interest": "Rank 1",
+          "change": "Breakout",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "pink valentines nails",
+          "query_type": "Rising",
+          "interest": "Rank 2",
+          "change": "+4,900%",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "valentine nail designs",
+          "query_type": "Rising",
+          "interest": "Rank 5",
+          "change": "+2,600%",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "simple valentines nails",
+          "query_type": "Rising",
+          "interest": "Rank 7",
+          "change": "+2,250%",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "nail inspo 2026",
+          "query_type": "Rising",
+          "interest": "Rank 18",
+          "change": "+750%",
+          "star": false,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "mardi gras nails",
+          "query_type": "Rising",
+          "interest": "Rank 21",
+          "change": "+550%",
+          "star": false,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "nail colors for january",
+          "query_type": "Rising",
+          "interest": "Rank 23",
+          "change": "+400%",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "press on nails",
+          "query_type": "Top",
+          "interest": "Index 4",
+          "change": "—",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "short nails",
+          "query_type": "Top",
+          "interest": "Index 3",
+          "change": "—",
+          "star": false,
+          "source_id": "gt-nail-2026-01"
+        },
+        {
+          "keyword": "pink nails",
+          "query_type": "Top",
+          "interest": "Index 3",
+          "change": "—",
+          "star": true,
+          "source_id": "gt-nail-2026-01"
+        }
+      ]
+    },
+    "page6": {
+      "search_query": "January nails",
+      "videos": [
+        {
+          "creator": "@nailsbyaran",
+          "published_at": "2026-01-10",
+          "views": 2300000,
+          "likes": 387800,
+          "comments": 361,
+          "caption": "January nails has been simple — preparing for pink and red nails",
+          "thumbnail": "evidence/tiktok/01-nailsbyaran-cover.png",
+          "url": "https://www.tiktok.com/@nailsbyaran/video/7593406392698932510",
+          "virality_reason": "长过程加上节前换色预告，让观众愿意停留并等待结果。",
+          "source_id": "tt-nailsbyaran-2026-01"
+        },
+        {
+          "creator": "@lifewithsol_",
+          "published_at": "2026-01-23",
+          "views": 4100000,
+          "likes": 241800,
+          "comments": 558,
+          "caption": "Blue cat-eye January nails",
+          "thumbnail": "evidence/tiktok/02-lifewithsol-cover.png",
+          "url": "https://www.tiktok.com/@lifewithsol_/video/7598421329037118750",
+          "virality_reason": "猫眼光线在镜头中非常明显，天然适合收藏和模仿。",
+          "source_id": "tt-lifewithsol-2026-01"
+        },
+        {
+          "creator": "@mittzy_baybee",
+          "published_at": "2026-01-09",
+          "views": 1200000,
+          "likes": 42200,
+          "comments": 223,
+          "caption": "January chrome Gel-X nail inspo",
+          "thumbnail": "evidence/tiktok/03-mittzy-baybee-cover.png",
+          "url": "https://www.tiktok.com/@mittzy_baybee/video/7593113942940044558",
+          "virality_reason": "6 秒直接展示成品，节奏快、信息集中，容易重复播放。",
+          "source_id": "tt-mittzy-2026-01"
+        },
+        {
+          "creator": "@callahanrahm",
+          "published_at": "2026-01-07",
+          "views": 501300,
+          "likes": 11000,
+          "comments": 191,
+          "caption": "In the January waiting room until Valentine's nails",
+          "thumbnail": "evidence/tiktok/04-callahanrahm-cover.png",
+          "url": "https://www.tiktok.com/@callahanrahm/video/7592411648065850638",
+          "virality_reason": "用一月过渡到情人节的故事，让豹纹法式有了季节理由。",
+          "source_id": "tt-callahan-2026-01"
+        },
+        {
+          "creator": "@yuunleeee",
+          "published_at": "2026-01-10",
+          "views": 94500,
+          "likes": 11000,
+          "comments": 65,
+          "caption": "DIY short nails — January edition",
+          "thumbnail": "evidence/tiktok/05-yuunleeee-cover.png",
+          "url": "https://www.tiktok.com/@yuunleeee/video/7593680414368173330",
+          "virality_reason": "短甲、条纹和圆点步骤简单，适合 DIY 用户跟做。",
+          "source_id": "tt-yunlee-2026-01"
+        }
+      ]
+    },
+    "page7": {
+      "include_keyword": "nails",
+      "keywords": [
+        {
+          "keyword": "valentines nails",
+          "search_volume": "Index 100",
+          "weekly_change": "+40%",
+          "monthly_change": "+1,500%",
+          "yearly_change": "+200%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "january nails",
+          "search_volume": "Index 29",
+          "weekly_change": "-70%",
+          "monthly_change": "+90%",
+          "yearly_change": "+40%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "pink nails",
+          "search_volume": "Index 15",
+          "weekly_change": "+4%",
+          "monthly_change": "+100%",
+          "yearly_change": "-5%",
+          "star": false,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "french tip nails",
+          "search_volume": "Index 13",
+          "weekly_change": "-4%",
+          "monthly_change": "+20%",
+          "yearly_change": "+60%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "short nails",
+          "search_volume": "Index 12",
+          "weekly_change": "-10%",
+          "monthly_change": "+40%",
+          "yearly_change": "+30%",
+          "star": false,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "neutral nails",
+          "search_volume": "Index 9",
+          "weekly_change": "-90%",
+          "monthly_change": "+300%",
+          "yearly_change": "+100%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "polka dot nails",
+          "search_volume": "Index 8",
+          "weekly_change": "-8%",
+          "monthly_change": "+20%",
+          "yearly_change": "+600%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "cat eye nails",
+          "search_volume": "Index 8",
+          "weekly_change": "+10%",
+          "monthly_change": "+3%",
+          "yearly_change": "+20%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "blue nails",
+          "search_volume": "Index 8",
+          "weekly_change": "-20%",
+          "monthly_change": "+50%",
+          "yearly_change": "+3%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "chrome nails",
+          "search_volume": "Index 5",
+          "weekly_change": "-20%",
+          "monthly_change": "-5%",
+          "yearly_change": "-30%",
+          "star": false,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "baddie nails",
+          "search_volume": "Index 5",
+          "weekly_change": "-20%",
+          "monthly_change": "+20%",
+          "yearly_change": "+400%",
+          "star": false,
+          "source_id": "pin-trends-2026-01"
+        },
+        {
+          "keyword": "simple valentines nails",
+          "search_volume": "Index 5",
+          "weekly_change": "+40%",
+          "monthly_change": "+10,000%+",
+          "yearly_change": "+100%",
+          "star": true,
+          "source_id": "pin-trends-2026-01"
+        }
+      ]
+    },
+    "page8": {
+      "events": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day",
+          "category": "Holiday / Reset",
+          "relevance": "新年焕新、年度趋势首发与自我护理需求集中。",
+          "opportunity": "主推奶白、裸色和护理型内容，主题用“New Year Nail Reset”。",
+          "url": "https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "source_id": "event-opm-2027-01"
+        },
+        {
+          "date": "2027-01-06/09",
+          "name": "CES 2027",
+          "category": "Beauty Tech",
+          "relevance": "Beauty Tech、AI 与个性化体验成为新品叙事窗口。",
+          "opportunity": "用猫眼移动光、AI 选色或快速教程，讲清 Makartt 的“未来感美甲”。",
+          "url": "https://www.ces.tech/about-ces/about-ces/",
+          "source_id": "event-ces-2027-01"
+        },
+        {
+          "date": "2027-01-10",
+          "name": "84th Golden Globes",
+          "category": "Entertainment",
+          "relevance": "红毯 manicure 与明星造型会迅速形成社媒模仿。",
+          "opportunity": "当天快速跟进明星红毯美甲，24 小时内发布平替色和复刻教程。",
+          "url": "https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/",
+          "source_id": "event-golden-globes-2027-01"
+        },
+        {
+          "date": "2027-01-10/12",
+          "name": "NRF 2027: Retail's Big Show",
+          "category": "Retail",
+          "relevance": "零售科技、体验与内容电商方向集中发布。",
+          "opportunity": "用套装、搭配购和达人演示，展示 Makartt 如何让选款更简单。",
+          "url": "https://nrfbigshow.nrf.com/attend/retails-big-show-overview",
+          "source_id": "event-nrf-2027-01"
+        },
+        {
+          "date": "2027-01-16/31",
+          "name": "NFL Playoffs",
+          "category": "Sports",
+          "relevance": "Wild Card 至 Conference Championships 提供连续三周的球队色与 watch-party 内容。",
+          "opportunity": "用可替换色块做球队色灵感，不直接使用受限队标。",
+          "url": "https://www.nfl.com/news/2026-27-national-football-league-important-dates",
+          "source_id": "event-nfl-2027-01"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day",
+          "category": "Federal Holiday",
+          "relevance": "品牌沟通需以价值观和社区行动为先。",
+          "opportunity": "不做节日促销；如发声，重点支持 Black nail artists 与社区合作。",
+          "url": "https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "source_id": "event-opm-2027-01"
+        },
+        {
+          "date": "2027-01-21/31",
+          "name": "Sundance Film Festival",
+          "category": "Film / Culture",
+          "relevance": "独立电影、美妆造型与冷地穿搭形成 editorial 内容机会。",
+          "opportunity": "用炭灰、冰蓝和半透明质感做“Indie Winter Nails”编辑感内容。",
+          "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+          "source_id": "event-sundance-2027-01"
+        }
+      ]
+    },
+    "page9": {
+      "trends": [
+        {
+          "name": "Icy Magnetic French",
+          "images": [
+            "evidence/pinterest/cat-eye-01.jpg",
+            "evidence/pinterest/cat-eye-02.jpg",
+            "evidence/magazine/allure/allure-2026-french-manicure-hero.webp"
+          ],
+          "why": "冰蓝猫眼既有镜头表现力，又能通过细法式降低日常佩戴门槛。适合主推“会移动的冬日光感”。",
+          "evidence_ids": [
+            "pin-trends-2026-01",
+            "pin-img-cat-eye",
+            "tt-lifewithsol-2026-01",
+            "tt-mittzy-2026-01",
+            "mag-allure-2026-01"
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Polka Dot Frost",
+          "images": [
+            "evidence/pinterest/polka-dot-01.jpg",
+            "evidence/pinterest/polka-dot-02.jpg",
+            "evidence/magazine/cosmopolitan/cosmo-2026-january-nails-snow.avif"
+          ],
+          "why": "圆点搜索持续增长，搭配奶白和冰蓝后更有冬季感。款式简单，适合 DIY 教程和多配色系列。",
+          "evidence_ids": [
+            "pin-trends-2026-01",
+            "pin-img-polka-dot",
+            "mag-vogue-2026-01",
+            "mag-allure-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Quiet Neutral Reset",
+          "images": [
+            "evidence/pinterest/neutral-01.jpg",
+            "evidence/pinterest/neutral-02.jpg",
+            "evidence/magazine/vogue/vogue-2026-manicure-colors-02.webp"
+          ],
+          "why": "奶白和裸色符合一月“重新开始”的情绪，也最容易覆盖通勤、短甲和日常用户。",
+          "evidence_ids": [
+            "pin-trends-2026-01",
+            "pin-img-neutral",
+            "mag-vogue-2026-01",
+            "mag-cosmo-2026-01"
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Valentine Waiting Room",
+          "images": [
+            "evidence/pinterest/simple-valentine-01.jpg",
+            "evidence/pinterest/simple-valentine-02.jpg",
+            "evidence/tiktok/04-callahanrahm-cover.png"
+          ],
+          "why": "情人节搜索从一月就开始上升。建议先用奶粉底色预热，再逐步加入爱心、红色和水钻。",
+          "evidence_ids": [
+            "gt-nail-2026-01",
+            "pin-trends-2026-01",
+            "pin-img-simple-valentine",
+            "tt-callahan-2026-01"
+          ],
+          "confidence": "high"
+        }
+      ]
+    },
+    "page10": {
+      "mode": "opportunity",
+      "opportunities": [
+        {
+          "name": "Milky Reset Duo",
+          "style": "奶白、果冻感、短甲通勤",
+          "products": [
+            {"sku": "C2138", "asin": "B0G3GHGB84", "name": "Milky White Gel", "sales_30d": 1048},
+            {"sku": "C2140", "asin": "B0G3GK6R1N", "name": "Milky Pink Gel", "sales_30d": 1266}
+          ],
+          "amazon": "标题和五点加入 milky jelly、sheer pink、January neutral nails；主图增加单层/双层叠涂和短甲效果对比。",
+          "social": "3 秒前后对比 → 单层/双层试色 → 搭配 3 套通勤穿搭 → 引导收藏色号。"
+        },
+        {
+          "name": "Icy Cat-eye French",
+          "style": "冰蓝猫眼、细法式、移动光感",
+          "products": [
+            {"sku": "C2119", "asin": "B0G3GRD1K2", "name": "Glass Cat Eye Gel", "sales_30d": 345},
+            {"sku": "G0570", "asin": "B0BRKSK745", "name": "5pcs Liner Brushes", "sales_30d": 349}
+          ],
+          "amazon": "组合成 Cat-eye French 搭配购；视频展示磁铁角度、细法式画法和最终移动光效。",
+          "social": "先拍光线移动特写 → 对比整甲猫眼和猫眼法式 → 30 秒拆解磁铁与拉线笔步骤。"
+        },
+        {
+          "name": "Polka Dot Press-on Kit",
+          "style": "奶白底、蓝色圆点、轻复古",
+          "products": [
+            {"sku": "F0950", "asin": "B0GFF49FRK", "name": "Press-on Nail Art Tools Kit", "sales_30d": 265},
+            {"sku": "C2138", "asin": "B0G3GHGB84", "name": "Milky White Gel", "sales_30d": 1048}
+          ],
+          "amazon": "主图直接展示“工具包 → 完成甲片”；加入 press-on design kit、polka dot nail art 等场景词。",
+          "social": "一套工具做 3 种点点款 → 每款只展示 3 个步骤 → 结尾投票选下一款配色。"
+        },
+        {
+          "name": "Valentine Accent Add-on",
+          "style": "奶粉底、爱心或水钻、小面积点缀",
+          "products": [
+            {"sku": "C2140", "asin": "B0G3GK6R1N", "name": "Milky Pink Gel", "sales_30d": 1266},
+            {"sku": "C0847", "asin": "B0868BTPYW", "name": "Rhinestone Glue 30g", "sales_30d": 25170}
+          ],
+          "amazon": "在两条 Listing 互相加入搭配购；A+ 增加爱心、水钻和小面积点缀的应用示例。",
+          "social": "先发布 January 奶粉裸甲 → 一周后只加爱心/水钻 → 用同一底色完成 Valentine 升级。"
+        }
+      ],
+      "validation_tests": []
+    }
+  }
+}
